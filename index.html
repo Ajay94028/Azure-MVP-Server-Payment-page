@@ -1,1 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Payment Error</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      background: #f4f6f9;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 40px;
+      max-width: 420px;
+      text-align: center;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .error-icon {
+      font-size: 50px;
+      color: #e74c3c;
+    }
+
+    h2 {
+      margin-top: 15px;
+      color: #333;
+    }
+
+    p {
+      color: #666;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .code {
+      background: #f1f1f1;
+      padding: 10px;
+      margin-top: 15px;
+      border-radius: 5px;
+      font-size: 13px;
+      color: #444;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <div class="error-icon">❌</div>
+    <h2>Payment Failed</h2>
+    <p>
+      This payment cannot be processed remotely.<br>
+      The system requires authentication from a pre-configured local server, which is not detected on this device.<br>
+      For security reasons, UPI or mobile payments from external locations are disabled.<br>
+      Please complete the payment from the authorized system only.<br>
+    </p>
+
+    <div class="code">
+      Error Code:SEC_LOCAL_NODE_403<br>
+      Message: No payment server found on this PC.
+    </div>
+
+    <p style="margin-top: 20px;">
+      Please contact the administrator or try again from the registered system.
+    </p>
+  </div>
+</body>
+</html>
 
